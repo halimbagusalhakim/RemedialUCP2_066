@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">buku</string>
+    <string name="entry_buku">Tambah Buku</string>
+    <string name="detail_buku">Detail Buku</string>
+    <string name="edit_buku">Edit Buku</string>
+
+    <string name="id_buku">ID Buku</string>
+    <string name="judul">Judul Buku</string>
+    <string name="id_kategori">ID Kategori</string>
+    <string name="status">Status</string>
+    <string name="required_field">* Wajib diisi</string>
+
+    <string name="btn_submit">Simpan Data</string>
+    <string name="back">Kembali</string>
+    <string name="delete">Hapus</string>
+    <string name="edit">Edit</string>
+
+</resources>
